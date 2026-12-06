@@ -1,0 +1,152 @@
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+
+body{
+
+font-family:Arial;
+
+background:#111;
+
+color:white;
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-around;
+
+padding:50px;
+
+overflow:hidden;
+
+}
+
+/* Text Animation */
+
+.content h1{
+
+font-size:55px;
+
+animation:textShow 1.5s ease;
+
+}
+
+.content p{
+
+font-size:20px;
+
+margin:20px 0;
+
+animation:textShow 2s ease;
+
+}
+
+button:hover{
+    background-color: rgb(16, 98, 206);
+    color: white;
+}
+
+@keyframes textShow{
+
+
+from{
+
+opacity:0;
+
+transform:translateX(-100px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+
+}
+
+button{
+
+padding:15px 35px;
+
+background:orange;
+
+border:none;
+
+border-radius:10px;
+
+font-size:18px;
+
+cursor:pointer;
+
+
+/* Button Animation */
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+
+50%{
+
+transform:scale(1.1);
+
+}
+
+
+}
+
+.image img{
+
+width:450px;
+
+border-radius:20px;
+
+
+/* Image Animation */
+
+animation:float 3s infinite ease-in-out;
+
+}
+
+
+
+
+
+@keyframes float{
+
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+transform:translateY(-25px);
+
+}
+
+
+}
